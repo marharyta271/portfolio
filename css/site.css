@@ -298,3 +298,8 @@ html:not(.js) .back-btn { display: none; }
   .site-nav { gap: 0 12px !important; font-size: 14px !important; }
   .site-nav a { min-width: 44px; justify-content: center; }
 }
+
+/* ≤560px: no room for CV in the top menu; it stays in Contact and the footer */
+@media (max-width: 560px) {
+  .site-nav .nav-cv { display: none !important; }
+}
